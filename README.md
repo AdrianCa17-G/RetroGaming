@@ -10,9 +10,14 @@ El objetivo principal es evitar la pérdida de datos cuando el programa se cierr
 
 ## Clases del Proyecto
 
+<img src="https://github.com/AdrianCa17-G/RetroGaming/blob/main/Imagenes/Clases.png" alt="Texto alternativo" width="300"/>
+
 ### Videojuego
 
 Esta clase representa un videojuego.
+
+<img src="https://github.com/AdrianCa17-G/RetroGaming/blob/main/Imagenes/clase_videojuego_1.png" alt="Texto alternativo"  width="750" height="700"/>
+<img src="https://github.com/AdrianCa17-G/RetroGaming/blob/main/Imagenes/clase_videojuego_2.png" alt="Texto alternativo"  width="550" height="400"/>
 
 #### Atributos
 
