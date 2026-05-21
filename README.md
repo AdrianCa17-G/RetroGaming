@@ -146,4 +146,4 @@ Finalmente, el usuario puede cerrar el sistema utilizando la opción **Salir**.
 
 ## Autor
 
-Proyecto realizado para práctica de clases, objetos y serialización en Java.
+Adrian Guaman
